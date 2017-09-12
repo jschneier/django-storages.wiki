@@ -1,1 +1,1 @@
-Welcome to the django-storages wiki!
+django-storages is a project to provide a variety of storage backends in a single library.
